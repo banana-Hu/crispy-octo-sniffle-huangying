@@ -1,4 +1,4 @@
-export const DEMO_LAST_DEVICE_ID_STORAGE_KEY = 'oleap-demo-last-device-id'
+uniapp-runexport const DEMO_LAST_DEVICE_ID_STORAGE_KEY = 'oleap-demo-last-device-id'
 
 export function getDemoLastDeviceId(defaultValue = '') {
   try {
