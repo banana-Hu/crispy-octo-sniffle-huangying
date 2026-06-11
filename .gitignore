@@ -1,0 +1,64 @@
+# 其他版本的文件夹（不传输）
+oleap-fastify-demo-main(3)/
+oleap-uniapp-demo-main(2)/
+yuanpengxinzeng/
+we-engine-client/
+weengine-web-client/
+weengine-web/
+
+# Server data (large files)
+server/data/ui-check/
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+**/dist/
+build/
+**/build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Cache
+.cache/
+*.cache
+
+# Claude/Trae settings
+.claude/
+.trae/
+.codebuddy/
+
+# Debug files
+unpackage/
+**/unpackage/
+
+# Temporary files
+*.tmp
+*.temp
+err.txt
+
+# Uploaded audio files
+uploads/audio/
+uploads/interviews/
+
+# Interview data
+data/interviews/
