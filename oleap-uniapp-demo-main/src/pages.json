@@ -1,0 +1,58 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "Oleap BLE"
+      }
+    },
+    {
+      "path": "pages/device/device",
+      "style": {
+        "navigationBarTitleText": "设备"
+      }
+    },
+    {
+      "path": "pages/record/record",
+      "style": {
+        "navigationBarTitleText": "录音"
+      }
+    },
+    {
+      "path": "pages/flash/flash",
+      "style": {
+        "navigationBarTitleText": "Flash"
+      }
+    },
+    {
+      "path": "pages/warehouse/work",
+      "style": {
+        "navigationBarTitleText": "冻语",
+        "navigationBarBackgroundColor": "#0a1628",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/warehouse/records",
+      "style": {
+        "navigationBarTitleText": "冻语记录",
+        "navigationBarBackgroundColor": "#0a1628",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/warehouse/detail",
+      "style": {
+        "navigationBarTitleText": "记录详情",
+        "navigationBarBackgroundColor": "#0a1628",
+        "navigationBarTextStyle": "white"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "Mechanic AI",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#f6f7f9"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "oleap-uniapp-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Oleap BLE SDK teaching demo for uni-app.",
+  "type": "module",
+  "scripts": {
+    "check:phase0": "node scripts/check-phase0.mjs",
+    "check:p1-android": "node scripts/check-p1-android.mjs",
+    "check:p2-control": "node scripts/check-p2-control.mjs",
+    "check:p3-recording": "node scripts/check-p3-recording.mjs",
+    "check:p3-demo": "node scripts/check-p3-demo.mjs",
+    "check:p4-flash": "node scripts/check-p4-flash.mjs",
+    "check:p5-ios": "node scripts/check-p5-ios.mjs",
+    "build:h5": "npx vite build",
+    "build": "npx vite build",
+    "server:warehouse": "node server/index.mjs"
+  },
+  "engines": {
+    "node": "24.16.0"
+  },
+  "devDependencies": {
+    "@dcloudio/uni-app": "3.0.0-alpha-5010220260604001",
+    "@dcloudio/uni-app-plus": "3.0.0-alpha-5010220260604001",
+    "@dcloudio/uni-components": "3.0.0-alpha-5010220260604001",
+    "@dcloudio/uni-h5": "3.0.0-alpha-5010220260604001",
+    "@dcloudio/uni-uts-v1": "3.0.0-alpha-5010220260604001",
+    "@dcloudio/vite-plugin-uni": "3.0.0-alpha-5010220260604001",
+    "sass": "^1.100.0",
+    "vite": "5.2.8",
+    "vue": "3.4.21"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "ffmpeg-static": "^5.3.0",
+    "multer": "^2.1.1"
+  }
+}
