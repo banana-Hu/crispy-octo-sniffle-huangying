@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(taskkill /F /IM node.exe)",
+      "Bash(node src/server.js)",
+      "Bash(curl -s http://127.0.0.1:3000/api/interview/positions)",
+      "Bash(python -m json.tool)",
+      "Bash(curl -s -X POST http://127.0.0.1:3000/api/interview/sessions/0f1ce95d-9948-4b38-ba64-71ee190be7e5/finish -H \"Content-Type: application/json\")",
+      "Bash(python -m json.tool --no-ensure-ascii)",
+      "Bash(curl -s -X POST http://127.0.0.1:3000/api/interview/sessions/121f8e92-5119-4e10-bdb1-c60f1e4a2d83/finish)",
+      "Bash(Get-ChildItem \"d:\\\\huangying\" -Depth 0)",
+      "Bash(Select-Object Name, PSIsContainer)",
+      "Bash(git -C d:\\\\huangying status)"
+    ]
+  }
+}
